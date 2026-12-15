@@ -10,7 +10,7 @@ theme:
   external_links:
     target: _blank
 
- nav:
+nav:
   - 首页: index.md
   - 前言: forward.md
   - Chapter 1 MATLAB基础：工程计算入门: Chapter1.md
