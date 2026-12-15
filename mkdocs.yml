@@ -16,18 +16,17 @@ nav:
   - Chapter 1 MATLAB基础：工程计算入门: Chapter1.md
   - Chapter 2 环境工程数据可视化: Chapter2.md
 
+palette: 
 
-  palette: 
+  - scheme: default
+    toggle:
+      icon: material/brightness-7 
+      name: Switch to dark mode
 
-    - scheme: default
-      toggle:
-        icon: material/brightness-7 
-        name: Switch to dark mode
-
-    - scheme: slate
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
+  - scheme: slate
+    toggle:
+      con: material/brightness-4
+      name: Switch to light mode
 
 extra:
   social:
