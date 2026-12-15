@@ -12,7 +12,7 @@ theme:
 
 nav:
   - 写在最前面: index.md
-  - 前言: Forward.md
+  - 前言: Foreward.md
   - "Chapter 1 MATLAB基础：工程计算入门": Chapter_1.md
   - "Chapter 2 环境工程数据可视化": Chapter_2.md
 
