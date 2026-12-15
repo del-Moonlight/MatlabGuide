@@ -10,11 +10,11 @@ theme:
   external_links:
     target: _blank
 
-  nav:
-  - Home: index.md
-  - First things first: First things first.md
-  - Compendium: compendium.md
-  - Chapter 1: Chapter 1.md
+ nav:
+  - 首页: index.md
+  - 前言: forward.md
+  - Chapter 1 MATLAB基础：工程计算入门: Chapter1.md
+  - Chapter 2 环境工程数据可视化: Chapter2.md
 
 
   palette: 
